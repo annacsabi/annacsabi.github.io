@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coach Team | Szervezetfejlesztés, Agilis transzformáció — Budapest</title>
+  <meta name="description" content="Coach Team — 10 fős soft skill kiképző központ: szervezet- és egyéni támogatás, coachok, tréner, mentálhigiénés szakértők. Agilitás és agilis transzformáció Budapesten.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f6fbff; /* very light blue */
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#0f766e; /* teal */
+      --accent-2:#2563eb; /* blue */
+      --soft:#e6f7f5;
+      --radius:14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.5}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    .brand h1{margin:0;font-size:18px}
+    .brand p{margin:0;color:var(--muted);font-size:13px}
+    nav a{margin-left:18px;color:var(--accent-2);text-decoration:none;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .hero-card{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:0 6px 20px rgba(15,23,42,0.06)}
+    .eyebrow{display:inline-block;padding:6px 10px;background:var(--soft);border-radius:999px;color:var(--accent);font-weight:600;font-size:12px}
+    .headline{font-size:28px;margin:14px 0}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .cta{display:inline-block;padding:12px 18px;border-radius:10px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;text-decoration:none;font-weight:700}
+
+    .features{display:flex;gap:14px;margin-top:18px}
+    .feature{flex:1;background:linear-gradient(180deg, rgba(15,118,110,0.05), transparent);padding:12px;border-radius:12px}
+    .feature h4{margin:6px 0}
+
+    .aside{padding:20px}
+    .card-quiet{background:linear-gradient(180deg,var(--soft),white);border-radius:12px;padding:18px}
+
+    section.services{margin-top:34px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .service{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+
+    .team{margin-top:26px}
+    .team-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+    .member{background:var(--card);padding:12px;border-radius:10px;text-align:center}
+    .avatar{width:72px;height:72px;border-radius:10px;margin:0 auto;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
+    .role{font-size:13px;color:var(--muted)}
+
+    .testimonials{margin-top:24px}
+    .testimonial{background:linear-gradient(180deg,white, #fbfeff);padding:16px;border-radius:12px;border-left:4px solid var(--accent-2)}
+
+    footer{margin-top:36px;padding:20px;border-radius:10px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .team-grid{grid-template-columns:repeat(3,1fr)}
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Coach Team",
+    "description":"10 fős soft skill kiképző központ: szervezetfejlesztés, agilis transzformáció, coachok és mentálhigiénés támogatás Budapesten.",
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"Budapest",
+      "addressCountry":"HU"
+    },
+    "areaServed":"Budapest, Magyarország",
+    "url":"#",
+    "telephone":"+36 1 234 5678"
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">CT</div>
+        <div>
+          <h1>Coach Team</h1>
+          <p>Soft skill kiképző központ • Szervezet- és egyéni támogatás</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Szolgáltatások</a>
+        <a href="#team">Csapat</a>
+        <a href="#contact">Kapcsolat</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-card">
+        <span class="eyebrow">Szervezetfejlesztés • Budapesten</span>
+        <h2 class="headline">Megbízható partner a szervezeti és egyéni fejlődésben</h2>
+        <p class="lead">10 fős tapasztalt csapatunk tréningekkel, coachinggal és mentálhigiénés támogatással segíti a csapatok hatékonyságát, jól-létét és agilis érettségét — nyugodt, empatikus módszerekkel.</p>
+        <a class="cta" href="#contact">Kérek ajánlatot</a>
+
+        <div class="features" aria-hidden="true">
+          <div class="feature">
+            <strong>Széles portfólió</strong>
+            <div class="sub">Szervezet- és egyéni fejlesztés, vezetői coaching, mentálhigiénés támogatás.</div>
+          </div>
+          <div class="feature">
+            <strong>Agilitás</strong>
+            <div class="sub">Agilis transzformáció, Scrum Master tapasztalat, csapat-agilitás fejlesztés.</div>
+          </div>
+        </div>
+
+        <section class="services" id="services">
+          <h3>Mit nyújtunk</h3>
+          <div class="grid">
+            <div class="service">
+              <h4>Szervezetfejlesztés</h4>
+              <p>Kulturális diagnózis, vezetői támogatás, stratégiai workshopok és folyamatos fejlesztési programok.</p>
+            </div>
+            <div class="service">
+              <h4>Agilis transzformáció</h4>
+              <p>Scrum Master szerep, csapatképzés, agilis munkamódszerek bevezetése és coacholása.</p>
+            </div>
+            <div class="service">
+              <h4>Coaching és tréning</h4>
+              <p>Vezetői coaching, soft skill tréningek, kommunikáció és konfliktuskezelés.</p>
+            </div>
+            <div class="service">
+              <h4>Mentálhigiénés támogatás</h4>
+              <p>Munkahelyi stresszkezelés, well-being programok és egyéni konzultációk.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="aside">
+        <div class="card-quiet">
+          <h4>Gyors tények</h4>
+          <ul>
+            <li>Csapat: 10 fő (1 fő tréner, 3 coach — mind Scrum Master szerepben is)</li>
+            <li>Székhely: Budapest</li>
+            <li>Szolgáltatások: szervezeti és egyéni támogatás, agilitás</li>
+          </ul>
+          <hr style="margin:12px 0;border:none;border-top:1px solid #edf2f7">
+          <p style="margin:0;font-size:14px;color:var(--muted)">Bizalom, empátia és szakmai alaposság — munkamódszerünk középpontjában az ember és a fenntartható teljesítmény áll.</p>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div class="card-quiet">
+          <h4>Kapcsolat</h4>
+          <p style="margin:0">Budapest • Telefon: +36 1 234 5678</p>
+          <p style="margin:0">Email: <a href="mailto:info@coachteam.hu">info@coachteam.hu</a></p>
+          <div style="margin-top:10px"><a class="cta" href="#contact">Időpontfoglalás</a></div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="team" id="team">
+      <h3>Csapatunk — tapasztalt és sokszínű</h3>
+      <p style="color:var(--muted)">Közös célunk, hogy támogassuk a szervezetek és munkatársaik fejlődését — személyre szabott módszerekkel.</p>
+      <div class="team-grid" style="margin-top:12px">
+        <!-- 10 members (initials used). You can replace with fotók és rövid bemutatkozások. -->
+        <div class="member"><div class="avatar">AN</div><div style="margin-top:8px;font-weight:700">Anna N.</div><div class="role">Fő tréner</div></div>
+        <div class="member"><div class="avatar">BK</div><div style="margin-top:8px;font-weight:700">Balázs K.</div><div class="role">Coach • Scrum Master</div></div>
+        <div class="member"><div class="avatar">CS</div><div style="margin-top:8px;font-weight:700">Csilla S.</div><div class="role">Coach • Scrum Master</div></div>
+        <div class="member"><div class="avatar">DG</div><div style="margin-top:8px;font-weight:700">Dániel G.</div><div class="role">Coach • Scrum Master</div></div>
+        <div class="member"><div class="avatar">EP</div><div style="margin-top:8px;font-weight:700">Eszter P.</div><div class="role">Mentálhigiénés</div></div>
+        <div class="member"><div class="avatar">FM</div><div style="margin-top:8px;font-weight:700">Feri M.</div><div class="role">Tanácsadó</div></div>
+        <div class="member"><div class="avatar">GB</div><div style="margin-top:8px;font-weight:700">Gábor B.</div><div class="role">Facilitátor</div></div>
+        <div class="member"><div class="avatar">HK</div><div style="margin-top:8px;font-weight:700">Hanna K.</div><div class="role">Szervezetfejlesztő</div></div>
+        <div class="member"><div class="avatar">IL</div><div style="margin-top:8px;font-weight:700">Imre L.</div><div class="role">Projekt coach</div></div>
+        <div class="member"><div class="avatar">JK</div><div style="margin-top:8px;font-weight:700">Judit K.</div><div class="role">HR & wellbeing</div></div>
+      </div>
+
+      <div class="testimonials" style="margin-top:18px">
+        <h4>Részvevők mondták</h4>
+        <div class="testimonial" style="margin-top:8px">
+          <p style="margin:0">„A workshop után a csapatunk kommunikációja és együttműködése kézzelfoghatóan javult. A Coach Team profin vezette a folyamatot, empatikusan és hatékonyan.” — Vezető, tech cég</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:24px">
+      <h3>Kapcsolat és ajánlatkérés</h3>
+      <div style="display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:12px">
+        <div style="background:var(--card);padding:18px;border-radius:12px">
+          <form action="mailto:info@coachteam.hu" method="post" enctype="text/plain">
+            <label for="name">Név</label><br>
+            <input id="name" name="Név" placeholder="Pl. Kovács Áron" style="width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #e6eef2"><br>
+            <label for="org">Szervezet</label><br>
+            <input id="org" name="Szervezet" placeholder="Cég neve" style="width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #e6eef2"><br>
+            <label for="msg">Üzenet / igény</label><br>
+            <textarea id="msg" name="Üzenet" rows="5" placeholder="Röviden mire van szükségük" style="width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #e6eef2"></textarea>
+            <div style="display:flex;gap:10px;align-items:center">
+              <button class="cta" type="submit" style="border:none;cursor:pointer">Küldés</button>
+              <a href="tel:+3612345678" style="margin-left:auto;color:var(--accent-2);font-weight:600">+36 1 234 5678</a>
+            </div>
+          </form>
+        </div>
+
+        <div style="padding:18px;background:linear-gradient(180deg,var(--soft),white);border-radius:12px">
+          <h4>Gyors konzultáció</h4>
+          <p style="color:var(--muted)">Szeretnél rövid, célzott beszélgetést egy kollégánkkal, hogy feltérképezzük az igényt? Válaszd az időpontfoglalást vagy írj emailt.</p>
+          <ul style="color:var(--muted);margin-top:10px">
+            <li>Időpontfoglalás: <a href="#contact" style="color:var(--accent-2)">Kattints ide</a></li>
+            <li>Email: <a href="mailto:info@coachteam.hu">info@coachteam.hu</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© Coach Team — Szervezetfejlesztés • Budapest</div>
+      <div style="text-align:right">Cím: Budapest • Telefon: +36 1 234 5678 • Email: info@coachteam.hu</div>
+    </footer>
+  </div>
+</body>
+</html>
